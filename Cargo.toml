@@ -1,0 +1,27 @@
+[package]
+name = "tick-tape"
+version = "0.1.1"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "A fixed-step simulation clock kept apart from rendering: an integer microsecond accumulator that runs every owed tick, a render-only alpha, hashed checkpoints, rewind by snapshot plus input tape, and a comparison of checkpoint logs that proves two runs identical. Works the same for recorded sensor input. no_std + alloc."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/tick-tape"
+documentation = "https://docs.rs/tick-tape"
+keywords = ["fixed-timestep", "deterministic", "replay", "simulation", "no-std"]
+categories = ["no-std", "simulation", "game-development", "date-and-time"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE"]
+
+[features]
+default = []
+# implements std::error::Error
+std = ["honest-core/std"]
+
+[dependencies]
+honest-core = "0.1.1"
+
+[profile.test]
+opt-level = 2
+
+[package.metadata.docs.rs]
+all-features = true

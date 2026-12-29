@@ -1,0 +1,16 @@
+[package]
+name = "tick-tape-py"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Python bindings for tick-tape (built with maturin, published to PyPI as tick-tape)"
+license = "MIT"
+
+[lib]
+name = "tick_tape"
+crate-type = ["cdylib"]
+
+[dependencies]
+tick-tape = { path = ".." }
+honest-core = "0.1.1"
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }

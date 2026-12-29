@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "tick-tape"
+version = "0.1.0"
+description = "A fixed-step clock kept apart from rendering: an integer accumulator that runs every owed tick, hashed checkpoints, rewind by snapshot plus input tape, and a comparison that proves two runs identical. Rust core, Python wheel."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "SuperInstance (Casey DiGennaro)" }]
+keywords = ["fixed-timestep", "deterministic", "replay", "simulation", "sensors"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/SuperInstance/tick-tape"
+Repository = "https://github.com/SuperInstance/tick-tape"
+
+[tool.maturin]
+module-name = "tick_tape"
+features = ["pyo3/extension-module"]
