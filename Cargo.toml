@@ -1,16 +1,18 @@
 [package]
 name = "tick-tape"
-version = "0.1.1"
+version = "0.1.3"
 edition = "2021"
 rust-version = "1.70"
-license = "MIT"
 description = "A fixed-step simulation clock kept apart from rendering: an integer microsecond accumulator that runs every owed tick, a render-only alpha, hashed checkpoints, rewind by snapshot plus input tape, and a comparison of checkpoint logs that proves two runs identical. Works the same for recorded sensor input. no_std + alloc."
-readme = "README.md"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/tick-tape"
+homepage = "https://crates.io/crates/tick-tape"
 documentation = "https://docs.rs/tick-tape"
+readme = "README.md"
 keywords = ["fixed-timestep", "deterministic", "replay", "simulation", "no-std"]
 categories = ["no-std", "simulation", "game-development", "date-and-time"]
-include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "SPEC.md", "CHANGELOG.md", "LICENSE", "LICENSE-MIT", "LICENSE-APACHE"]
+exclude = ["target"]
 
 [features]
 default = []
